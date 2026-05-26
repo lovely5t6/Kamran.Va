@@ -1,0 +1,76 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings
+.classpath
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if using any build tools in future)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Compiled files
+*.min.js
+*.min.css
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build and distribution folders
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Dependency directories
+.npm
+.eslintcache
+
+# Cache
+.cache/
+.parcel-cache/
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Configuration backups
+config.backup.js
+settings.backup.json
+
+# Temporary files
+tmp/
+temp/
+*.temp
+
+# Production files to exclude
+.netlify/

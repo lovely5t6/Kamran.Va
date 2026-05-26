@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Store Management Service | Muhammad Kamran</title>
+  <meta name="description" content="Full store management for ecommerce platforms. Handle daily operations, inventory, orders, and customer communications professionally.">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-brand-light text-gray-800">
+
+  <!-- Header / Navigation -->
+  <header class="fixed w-full top-0 z-50 bg-white shadow-sm border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex-shrink-0 flex items-center">
+          <a class="text-2xl font-bold text-brand-dark tracking-tight" href="index.html">
+            M. Kamran<span class="text-brand-blue">.</span>
+          </a>
+        </div>
+        
+        <nav class="hidden md:flex space-x-8">
+          <a class="text-gray-600 hover:text-brand-blue font-medium transition duration-300" href="index.html#home">Home</a>
+          <a class="text-gray-600 hover:text-brand-blue font-medium transition duration-300" href="index.html#about">About</a>
+          <a class="text-gray-600 hover:text-brand-blue font-medium transition duration-300" href="index.html#services">Services</a>
+          <a class="text-gray-600 hover:text-brand-blue font-medium transition duration-300" href="index.html#portfolio">Portfolio</a>
+          <a class="text-gray-600 hover:text-brand-blue font-medium transition duration-300" href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center">
+          <a class="bg-brand-blue hover:bg-blue-700 text-white px-6 py-2.5 rounded-full font-medium transition duration-300 shadow-md hover:shadow-lg" href="index.html#contact">
+            Hire Me <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+
+        <div class="md:hidden flex items-center">
+          <button class="text-gray-600 hover:text-brand-blue focus:outline-none" id="mobile-menu-btn">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full" id="mobile-menu">
+      <div class="px-4 pt-2 pb-6 space-y-2">
+        <a class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50 rounded-md" href="index.html#home">Home</a>
+        <a class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50 rounded-md" href="index.html#about">About</a>
+        <a class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50 rounded-md" href="index.html#services">Services</a>
+        <a class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50 rounded-md" href="index.html#portfolio">Portfolio</a>
+        <a class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50 rounded-md" href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="pt-28 pb-4 bg-white border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center text-sm">
+        <a href="index.html" class="text-brand-blue hover:underline">Home</a>
+        <i class="fa-solid fa-chevron-right mx-3 text-gray-400"></i>
+        <a href="index.html#services" class="text-brand-blue hover:underline">Services</a>
+        <i class="fa-solid fa-chevron-right mx-3 text-gray-400"></i>
+        <span class="text-gray-600">Store Management</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <!-- Service Hero Section -->
+    <section class="py-16 lg:py-24 bg-gradient-to-br from-white to-blue-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+          <div class="w-full lg-w-half">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-brand-blue font-semibold text-sm mb-6 border border-blue-200">
+              <i class="fa-solid fa-store mr-2"></i> Store Management Service
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-brand-dark leading-tight mb-6">
+              Full Store Operations, <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-brand-green">Handled Perfectly</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-6 leading-relaxed">
+              Complete store management covering daily operations, inventory management, order processing, and customer communications. Stay focused on growth while we handle everything else.
+            </p>
+            <a class="inline-block bg-brand-blue hover:bg-blue-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="index.html#contact">
+              Let's Manage Your Store
+            </a>
+          </div>
+          
+          <div class="w-full lg:w-1/2">
+            <div class="relative">
+              <div class="bg-blue-100 rounded-3xl overflow-hidden shadow-2xl">
+                <div class="aspect-square flex items-center justify-center bg-gradient-to-br from-brand-blue/20 to-brand-green/20">
+                  <i class="fa-solid fa-store text-8xl text-brand-blue opacity-50"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Operations -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-2">Daily Operations</h2>
+          <h3 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Complete Store Management</h3>
+          <p class="text-gray-600 text-lg">Everything you need for professional store operations</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-inbox"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Order Management</h4>
+            <p class="text-gray-600 leading-relaxed">Daily order processing, tracking, and fulfillment coordination across all platforms.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-boxes-stacked"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Inventory Management</h4>
+            <p class="text-gray-600 leading-relaxed">Stock level monitoring, updates, and synchronization across all your selling channels.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Customer Communication</h4>
+            <p class="text-gray-600 leading-relaxed">Professional customer support, inquiries handling, and complaint resolution.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-chart-column"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Performance Monitoring</h4>
+            <p class="text-gray-600 leading-relaxed">Daily tracking of sales, ratings, metrics, and performance analytics reporting.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Account Protection</h4>
+            <p class="text-gray-600 leading-relaxed">Policy compliance, account health monitoring, and dispute prevention.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6">
+              <i class="fa-solid fa-chart-area"></i>
+            </div>
+            <h4 class="text-xl font-bold text-brand-dark mb-3">Monthly Reports</h4>
+            <p class="text-gray-600 leading-relaxed">Comprehensive monthly business reports with insights and recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Management Process -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-2">Our Process</h2>
+          <h3 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">How We Manage Your Store</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-12">
+          <!-- Step 1 -->
+          <div class="relative">
+            <div class="bg-brand-blue text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mb-4 mx-auto">1</div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 min-h-40">
+              <h4 class="font-bold text-brand-dark mb-3 text-center">Check Orders</h4>
+              <p class="text-gray-600 text-sm text-center">Review all new orders and fulfillment requirements daily.</p>
+            </div>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden md:flex items-center justify-center">
+            <i class="fa-solid fa-arrow-right text-brand-blue text-2xl"></i>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative">
+            <div class="bg-brand-blue text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mb-4 mx-auto">2</div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 min-h-40">
+              <h4 class="font-bold text-brand-dark mb-3 text-center">Update Inventory</h4>
+              <p class="text-gray-600 text-sm text-center">Maintain accurate inventory across all platforms in real-time.</p>
+            </div>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden md:flex items-center justify-center">
+            <i class="fa-solid fa-arrow-right text-brand-blue text-2xl"></i>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative">
+            <div class="bg-brand-blue text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mb-4 mx-auto">3</div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 min-h-40">
+              <h4 class="font-bold text-brand-dark mb-3 text-center">Customer Support</h4>
+              <p class="text-gray-600 text-sm text-center">Respond to customer inquiries professionally and promptly.</p>
+            </div>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden md:flex items-center justify-center">
+            <i class="fa-solid fa-arrow-right text-brand-blue text-2xl"></i>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="relative">
+            <div class="bg-brand-blue text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mb-4 mx-auto">4</div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 min-h-40">
+              <h4 class="font-bold text-brand-dark mb-3 text-center">Monitor & Report</h4>
+              <p class="text-gray-600 text-sm text-center">Track all metrics and provide detailed performance reports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-2">Pricing</h2>
+          <h3 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Flexible Management Plans</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200">
+            <h4 class="text-2xl font-bold text-brand-dark mb-2">Part-Time</h4>
+            <p class="text-gray-600 mb-6">Up to 50 orders/month</p>
+            <div class="text-4xl font-extrabold text-brand-blue mb-6">$199 <span class="text-lg text-gray-600">/month</span></div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Daily order processing</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Inventory management</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Basic customer support</span></li>
+            </ul>
+            <button class="w-full bg-gray-200 hover:bg-gray-300 text-brand-dark font-bold py-3 px-6 rounded-lg transition duration-300">Get Started</button>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl border-2 border-brand-blue shadow-xl transform scale-105">
+            <div class="bg-brand-blue text-white px-4 py-2 rounded-full inline-block text-sm font-bold mb-4">Most Popular</div>
+            <h4 class="text-2xl font-bold text-brand-dark mb-2">Full-Time</h4>
+            <p class="text-gray-600 mb-6">Up to 500 orders/month</p>
+            <div class="text-4xl font-extrabold text-brand-blue mb-6">$599 <span class="text-lg text-gray-600">/month</span></div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Everything in Part-Time</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Premium customer support</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Weekly analytics reports</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Inventory synchronization</span></li>
+            </ul>
+            <button class="w-full bg-brand-blue hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Get Started</button>
+          </div>
+
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200">
+            <h4 class="text-2xl font-bold text-brand-dark mb-2">Enterprise</h4>
+            <p class="text-gray-600 mb-6">Unlimited orders</p>
+            <div class="text-4xl font-extrabold text-brand-blue mb-6">Custom <span class="text-lg text-gray-600">/month</span></div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Everything included</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Multi-store management</span></li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> <span class="text-gray-700">Dedicated account manager</span></li>
+            </ul>
+            <button class="w-full bg-brand-blue hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Contact Us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="py-20 bg-gradient-to-br from-blue-600 to-blue-700 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Store Management Results</h2>
+          <p class="text-blue-100 text-lg">Proven results from professional store management</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm border border-white/20">
+            <div class="text-4xl font-extrabold mb-2">99%</div>
+            <p class="text-blue-100">Seller Rating</p>
+          </div>
+          <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm border border-white/20">
+            <div class="text-4xl font-extrabold mb-2">1000+</div>
+            <p class="text-blue-100">Orders Processed</p>
+          </div>
+          <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm border border-white/20">
+            <div class="text-4xl font-extrabold mb-2">98%</div>
+            <p class="text-blue-100">On-Time Delivery</p>
+          </div>
+          <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm border border-white/20">
+            <div class="text-4xl font-extrabold mb-2">100%</div>
+            <p class="text-blue-100">Customer Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gray-50 rounded-3xl p-8 md:p-12 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Get Your Store Running Smoothly</h2>
+          <p class="text-gray-600 text-lg mb-8 max-w-2xl mx-auto">Let me handle all daily operations so you can focus on growth. Professional management that keeps your store running perfectly.</p>
+          <a class="inline-block bg-brand-blue hover:bg-blue-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="index.html#contact">
+            Get Store Management <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h5 class="text-white font-bold mb-4">M. Kamran VA</h5>
+          <p class="text-sm">Professional Ecommerce Virtual Assistant helping sellers grow on all major marketplaces.</p>
+        </div>
+        <div>
+          <h5 class="text-white font-bold mb-4">Quick Links</h5>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-brand-blue transition">Home</a></li>
+            <li><a href="index.html#about" class="hover:text-brand-blue transition">About</a></li>
+            <li><a href="index.html#services" class="hover:text-brand-blue transition">Services</a></li>
+            <li><a href="index.html#contact" class="hover:text-brand-blue transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white font-bold mb-4">Services</h5>
+          <ul class="space-y-2 text-sm">
+            <li><a href="product-listing.html" class="hover:text-brand-blue transition">Product Listing</a></li>
+            <li><a href="seo-optimization.html" class="hover:text-brand-blue transition">SEO Optimization</a></li>
+            <li><a href="store-management.html" class="hover:text-brand-blue transition">Store Management</a></li>
+            <li><a href="customer-support.html" class="hover:text-brand-blue transition">Customer Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white font-bold mb-4">Connect</h5>
+          <div class="flex space-x-4">
+            <a href="https://wa.me/1234567890" class="hover:text-brand-blue transition"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:your.email@example.com" class="hover:text-brand-blue transition"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#" class="hover:text-brand-blue transition"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" class="hover:text-brand-blue transition"><i class="fa-brands fa-fiverr"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-8 text-center">
+        <p class="text-sm">&copy; 2024 Muhammad Kamran. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
